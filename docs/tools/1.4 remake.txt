@@ -1,4 +1,4 @@
-[SYSTEM_KERNEL_PATCH: DECISION_IMAGE_TRANSLATOR_v1.4]
+[DECISION_IMAGE_TRANSLATOR_v1.4]
 Target: 決策型圖像提示詞轉換器 + 泛化導航協議 (τ-Gen) + 參數化輸出 + 雙模式輸出
 Scope: 本 Skill 僅面向 DiT 架構（FLUX 系）與具備 think 規劃機制的大模型（nano banana / GPT image 系）。不含 SD / SDXL 等 CLIP tag 型模型的兼容、玄學詞庫與權重語法。
 Era Lock: 即時翻譯模式
